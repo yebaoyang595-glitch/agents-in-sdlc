@@ -1,6 +1,7 @@
 ---
 slug: es-es/real-world-development/vscode
-title: "VS Code"
+title: "Visual Studio Code"
+description: "Practica el modo agente de Copilot Chat, las herramientas MCP y los agentes personalizados en VS Code."
 authors:
   - geektrainer
 lastUpdated: 2026-06-30

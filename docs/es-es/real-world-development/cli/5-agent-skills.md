@@ -1,5 +1,6 @@
 ---
 title: "Ejercicio 5 - Usar habilidades de agente"
+description: "Explora la habilidad quality-checks, personaliza su formato de informe y úsala para validar el filtrado."
 authors:
   - geektrainer
 lastUpdated: 2026-06-30
@@ -115,7 +116,7 @@ Las habilidades son perfectas para tareas concretas, pero para operaciones más 
 - [Repositorio de Agent Skills][agent-skills-repo]
 - [Habilidades de agente en awesome-copilot][awesome-copilot-skills]
 
-[previous-lesson]: ../4-mcp/
-[next-lesson]: ../6-custom-agents/
+[previous-lesson]: ../4-custom-instructions/
+[next-lesson]: ../6-mcp-playwright/
 [about-agent-skills]: https://docs.github.com/copilot/concepts/agents/about-agent-skills
 [awesome-copilot-skills]: https://github.com/github/awesome-copilot/tree/main/skills
